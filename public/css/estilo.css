@@ -1,0 +1,64 @@
+:root {
+    --bg: #0b0f12;
+    --card: #0f1720;
+    --muted: #9aa4ad;
+    --accent: #6ee7b7;
+    --danger: #ff6b6b;
+    --glass: rgba(255,255,255,0.03);
+    --text: #fff;
+    }
+    
+    
+    [data-theme="light"] {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --muted: #5b6670;
+    --accent: #0ea5a0;
+    --danger: #dc2626;
+    --glass: rgba(15,23,42,0.04);
+    --text: #131212;
+    }
+    
+    
+    html, body {
+    height: 100%;
+    background: linear-gradient(180deg, var(--bg), #071018 90%);
+    color: var(--text) !important ;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    
+    
+    .card-auth {
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(226, 219, 219, 0.01));
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+    color: var(--text);
+    }
+    
+    
+    .form-control, .form-select {
+    background: var(--card);
+    border: 1px solid rgba(255,255,255,0.03);
+    color: inherit;
+    }
+    
+    
+    .form-control::placeholder { color: var(--muted); }
+    .small-muted { color: var(--muted); }
+    
+    
+    .btn-accent {
+    background: linear-gradient(90deg, var(--accent), #34d399);
+    border: none;
+    color: #042018;
+    font-weight: 600;
+    }
+    
+    
+    footer { color: var(--text); }
+    
+    
+    @media (max-width: 720px) {
+    .card-auth { margin: 1rem; }
+    }

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registrar Venda</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilo.css" rel="stylesheet">
+</head>
+<body>
+    <header class="py-3 border-bottom border-secondary">
+        <div class="container d-flex justify-content-between align-items-center">
+          <h4 class="fw-bold mb-0">Painel de Vendas</h4>
+          <div class="d-flex gap-3 align-items-center">
+            <a href="index.html" class="btn btn-outline-light btn-sm">Início</a>
+            <a href="listagem.html" class="btn btn-outline-light btn-sm">Lista</a>
+            <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+            <a href="cadastro.html" class="btn btn-outline-light btn-sm">Cadastre-se</a>
+          </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <div class="card card-auth p-4">
+            <h3 class="fw-bold mb-4 text-center">Registrar Nova Venda</h3>
+
+            <form id="vendaForm" novalidate>
+                <div class="mb-3">
+                    <label class="form-label">Produto</label>
+                    <select id="produto" class="form-select" required>
+                        <option value="">Selecione um produto</option>
+                        <!-- Esses valores serão carregados via JS futuramente -->
+                        <option value="1" data-preco="79.90">Fone Bluetooth</option>
+                        <option value="2" data-preco="149.90">Mouse Gamer RGB</option>
+                        <option value="3" data-preco="249.00">Teclado Mecânico</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Quantidade</label>
+                    <input id="quantidade" type="number" min="1" class="form-control" placeholder="1" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Valor Total (R$)</label>
+                    <input id="valorTotal" type="text" class="form-control" readonly>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Data da Venda</label>
+                    <input id="dataVenda" type="date" class="form-control" required>
+                </div>
+
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-accent btn-lg">Registrar Venda</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="text-center mt-4 small-muted">
+        &copy; 2025 — Sistema de Controle de Vendas
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/venda.js"></script>
+</body>
+</html>
